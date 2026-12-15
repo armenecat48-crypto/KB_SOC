@@ -1,3 +1,25 @@
+
+
+คลังความรู้ Edge AI SoC & ระบบตรวจสอบสะพาน (6 ไฟล์ .md | เน้นออกแบบ ไม่มีโค้ด)
+│
+├── 1. ชิปประมวลผล Edge AI & วิดีโอ
+│   ├── Axera: สเปกและการใช้งาน (AX8850, AX650N, AX630C)
+│   ├── ISP vs. VPU: ประมวลผลภาพกล้อง & เร่งความเร็ว H.264/H.265
+│   └── Huawei Ascend: ระบบ DVPP, VDEC/VENC, VPC, AIPP (เทียบกับ Axera)
+│
+├── 2. พื้นฐานฮาร์ดแวร์ (MPSoC & FPGA)
+│   ├── การทำงานร่วมกันของ CPU + FPGA Logic
+│   ├── การส่งข้อมูลผ่าน AXI / DMA
+│   └── แนวคิด Heterogeneous Computing
+│
+├── 3. การออกแบบระบบตรวจสอบสะพาน (Bridge Monitoring)
+│   ├── ผสานข้อมูล: กล้อง CCTV + เซนเซอร์วัดแรงสั่นสะเทือน (ADXL355)
+│   └── เป้าหมาย: เฝ้าระวังและคาดการณ์ความเสียหายโครงสร้างล่วงหน้า
+│
+└── 4. แนวทางติดตั้งใช้งานจริง (บนบอร์ด KV260)
+    ├── ฝั่ง FPGA: รับข้อมูลและกรองสัญญาณแบบ Real-time
+    └── ฝั่ง CPU: ทำ AI Fusion ➔ ตรวจจับความผิดปกติ ➔ แจ้งเตือนผ่าน MQTT
+
 This is a Thai-language technical knowledge base, not a traditional software repository. It currently contains six Markdown documents covering edge AI SoCs and bridge-monitoring architecture.
 
 Axera and edge video processors: AX8850, AX650N, and AX630C specifications and use cases.
