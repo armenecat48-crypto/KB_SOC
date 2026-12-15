@@ -1,4 +1,4 @@
-![KB_SOC](./images/ Gemini_Generated_Image_sc4zsc4zsc4zsc4z.jpg)
+![KB_SOC](./Gemini_Generated_Image_sc4zsc4zsc4zsc4z.jpeg)
 
 คลังความรู้ Edge AI SoC & ระบบตรวจสอบสะพาน (6 ไฟล์ .md | เน้นออกแบบ ไม่มีโค้ด)
 │
